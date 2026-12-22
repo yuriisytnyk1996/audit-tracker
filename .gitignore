@@ -16,3 +16,6 @@ dist/
 
 # Scanner output
 reports/
+
+# Claude Code personal settings
+.claude/settings.local.json
