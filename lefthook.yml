@@ -1,0 +1,9 @@
+pre-commit:
+  commands:
+    secrets:
+      run: just secrets
+
+commit-msg:
+  commands:
+    conventional:
+      run: cog verify --file {1}

@@ -2,3 +2,10 @@
 _.file=".env"
 JAVA_TOOL_OPTIONS="-Duser.timezone=UTC"
 JAVA_HOME = "/opt/homebrew/opt/openjdk@25/libexec/openjdk.jdk/Contents/Home"
+
+[tools]
+gitleaks = "8.30.1"
+just = "1.60.0"
+lefthook = "2.0.13"
+"github:dmno-dev/varlock" = "1.26.0"
+cocogitto = "7.0.0"
