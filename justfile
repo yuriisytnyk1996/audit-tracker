@@ -17,3 +17,6 @@ secrets:
 
 secrets-all:
   gitleaks git --redact
+
+seal:
+  varlock keychain import .env
