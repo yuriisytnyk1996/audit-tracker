@@ -18,5 +18,10 @@ secrets:
 secrets-all:
   gitleaks git --redact
 
+[macos]
 seal:
   varlock keychain import .env
+
+[linux]
+seal:
+  varlock encrypt --file .env
