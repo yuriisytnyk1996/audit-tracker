@@ -7,3 +7,8 @@ commit-msg:
   commands:
     conventional:
       run: cog verify --file {1}
+
+pre-push:
+  commands:
+    test:
+      run: just test
