@@ -1,11 +1,16 @@
+in_api := "cd api && varlock run --path ../ --"
+
 run:
-  cd api && ./mvnw spring-boot:run
+  {{in_api}} ./mvnw spring-boot:run
 
 test:
-  cd api && ./mvnw test
+  {{in_api}} ./mvnw test
 
 build:
-  cd api && ./mvnw clean package
+  {{in_api}} ./mvnw clean package
+
+db:
+  varlock run -- docker compose up -d
 
 secrets:
   gitleaks git --pre-commit --staged --redact
