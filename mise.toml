@@ -1,0 +1,4 @@
+[env]
+_.file=".env"
+JAVA_TOOL_OPTIONS="-Duser.timezone=UTC"
+JAVA_HOME = "/opt/homebrew/opt/openjdk@25/libexec/openjdk.jdk/Contents/Home"

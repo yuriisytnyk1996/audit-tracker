@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:19
+    environment:
+      POSTGRES_DB: audit_workspace
+      POSTGRES_USER: audit_app
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
