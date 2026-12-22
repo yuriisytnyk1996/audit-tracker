@@ -3,7 +3,7 @@
 Goal: become a fullstack developer (Spring Boot, PostgreSQL, Astro) who works with AI SDLC and security.
 Pace: 5-7 hours a week, about 26 weeks. Week numbers are estimates; a stage ends when its "Done when" is met.
 
-**Current stage: 0**
+**Current stage: 1**
 
 ## The app: audit workspace
 
@@ -24,10 +24,10 @@ Weekly rhythm: 4 h building, 1 h security lab, 1 h review with Claude and explai
 - [ ] Ask the team: what takes the most time in an audit today, and is there a sample report or template (with no client data)?
 
 ## Stage 0: Setup (week 1)
-- [ ] Generate the API with Spring Initializr
-- [ ] Run PostgreSQL with Docker Compose
-- [ ] `GET /api/health` returns 200
-- [ ] First commit
+- [x] Generate the API with Spring Initializr
+- [x] Run PostgreSQL with Docker Compose
+- [x] `GET /api/health` returns 200
+- [x] First commit
 
 **Done when:** the app starts, connects to the database, and is in git.
 
