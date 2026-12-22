@@ -10,8 +10,8 @@ dev:
 run:
   {{in_api}} ./mvnw spring-boot:run
 
-test:
-  {{in_api}} ./mvnw test
+test *args:
+  {{in_api}} ./mvnw test {{args}}
 
 build:
   {{in_api}} ./mvnw clean package
