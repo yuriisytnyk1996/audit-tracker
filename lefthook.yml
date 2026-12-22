@@ -3,7 +3,7 @@ pre-commit:
     secrets:
       run: just secrets
     env-leaks:
-      run: varlock scan --staged
+      run: just env-leaks
 
 commit-msg:
   commands:

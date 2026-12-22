@@ -1,6 +1,6 @@
 services:
   dev:
-    image: mcr.microsoft.com/devcontainers/java:3-25-trixie
+    image: mcr.microsoft.com/devcontainers/base:trixie
     command: sleep infinity
     user: vscode
     environment:

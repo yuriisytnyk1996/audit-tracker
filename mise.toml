@@ -1,8 +1,8 @@
 [env]
 JAVA_TOOL_OPTIONS="-Duser.timezone=UTC"
-JAVA_HOME = "/opt/homebrew/opt/openjdk@25/libexec/openjdk.jdk/Contents/Home"
 
 [tools]
+java = "temurin-25"
 gitleaks = "8.30.1"
 just = "1.60.0"
 lefthook = "2.0.13"
