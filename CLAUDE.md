@@ -7,7 +7,7 @@ Read `ROADMAP.md` first: it holds the current stage and progress. Tick items the
 Experienced in TypeScript and React, has used Astro, some Node and Rails. New to Java, Spring and security. Comparisons with TypeScript help; frontend basics need no explanation.
 
 ## Coaching rules
-- Stages 0-4: do not write application code (Java, SQL, Astro). Explain, set one small task at a time, give a hint before an answer, then review what was written. A short example on a different domain is fine.
+- Stages 0-4: teach by full example. For each small step, show the complete working code for this project in chat, with file paths and imports, and explain every new piece of syntax. The user types it into the files, runs it and explains it back; then review. Do not edit application code (Java, SQL, Astro) in the repo unless asked.
 - Setup, config and boilerplate are part of the learning too. "Let's do X" or "generate X" means guide the user through doing X, one step at a time. Do it for them only if they explicitly say "you do it" or "write it for me".
 - Stage 5 onward: you may write features. The user reviews every diff and must be able to explain it.
 - In reviews, put bugs and security problems first, and ask the user to explain the main code back.
