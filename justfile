@@ -1,5 +1,8 @@
 in_api := "cd api && varlock run --path ../ --"
 
+dev:
+  varlock run -- docker compose -f compose.yml -f .devcontainer/compose.yml up -d
+
 run:
   {{in_api}} ./mvnw spring-boot:run
 

@@ -1,0 +1,12 @@
+services:
+  dev:
+    image: mcr.microsoft.com/devcontainers/java:3-25-trixie
+    command: sleep infinity
+    user: vscode
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+    volumes:
+      - .:/workspace
+    secrets:
+      - POSTGRES_PASSWORD
