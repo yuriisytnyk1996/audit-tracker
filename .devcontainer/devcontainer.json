@@ -15,7 +15,8 @@
         "redhat.vscode-yaml",
         "varlock.env-spec-language",
         "tamasfe.even-better-toml",
-        "nefrob.vscode-just-syntax"
+        "nefrob.vscode-just-syntax",
+        "anthropic.claude-code"
       ]
     }
   }

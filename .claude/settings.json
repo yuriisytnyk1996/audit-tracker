@@ -4,14 +4,5 @@
       "Bash(git reset --hard *)",
       "Read(.env)"
     ]
-  },
-  "sandbox": {
-    "enabled": true,
-    "network": {
-      "allowedDomains": [
-        "repo.maven.apache.org",
-        "github.com"
-      ]
-    }
   }
 }
