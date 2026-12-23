@@ -16,4 +16,8 @@ public record Audit(
   public Audit withStatus(AuditStatus newStatus) {
     return new Audit(id, name, newStatus, createdAt);
   }
+
+  public Audit withName(String newName) {
+    return new Audit(id, newName, status, createdAt);
+  }
 }

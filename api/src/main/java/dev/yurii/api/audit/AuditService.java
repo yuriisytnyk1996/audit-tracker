@@ -25,4 +25,38 @@ public class AuditService {
   public Optional<Audit> findById(UUID id) {
     return Optional.ofNullable(audits.get(id));
   }
+
+  public boolean delete(UUID id) {
+    if (!audits.containsKey(id)) {
+      return false;
+    }
+  
+    audits.computeIfPresent(id, (key, audit) -> {
+      if (audit.status() == AuditStatus.CLOSED) {
+        throw new AuditClosedException(id);
+      }
+
+      return null;
+    });
+
+    return true;
+  }
+
+  public Optional<Audit> rename(UUID id, String name) {
+    return Optional.ofNullable(audits.computeIfPresent(id, (key, audit) -> {
+      if (audit.status() == AuditStatus.CLOSED) {
+        throw new AuditClosedException(id);
+      }
+      return audit.withName(name);
+    }));
+  }
+
+  public Optional<Audit> changeStatus(UUID id, AuditStatus next) {
+    return Optional.ofNullable(audits.computeIfPresent(id, (key, audit) -> {
+      if (!audit.status().canMoveTo(next)) {
+        throw new InvalidStatusChangeException(audit.status(), next);
+      }
+      return audit.withStatus(next);
+    }));
+  }
 }

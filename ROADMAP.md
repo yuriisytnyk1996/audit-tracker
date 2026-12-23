@@ -36,7 +36,7 @@ Weekly rhythm: 4 h building, 1 h security lab, 1 h review with Claude and explai
 - [ ] Spring: controllers, services, dependency injection
 - [ ] CRUD for audits and their scope items, in memory
 - [ ] CRUD for findings, in memory
-- [ ] Audit status rules: draft, active, reporting, closed; a closed audit cannot be edited
+- [x] Audit status rules: draft, active, reporting, closed; a closed audit cannot be edited
 - [ ] Validation and error handling
 - [ ] Tests for every endpoint
 - [ ] Lab: access control (PortSwigger)

@@ -1,3 +1,8 @@
 package dev.yurii.api.audit;
 
-public record CreateAuditRequest(String name) {}
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
+public record CreateAuditRequest(
+  @NotBlank @Size(max = 100) String name
+) {}
