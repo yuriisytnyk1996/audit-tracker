@@ -6,7 +6,12 @@ services:
     environment:
       POSTGRES_HOST: postgres
       POSTGRES_PORT: 5432
+      CLAUDE_CONFIG_DIR: /home/vscode/.claude
     volumes:
       - .:/workspace
+      - claude-config:/home/vscode/.claude
     secrets:
       - POSTGRES_PASSWORD
+
+volumes:
+  claude-config:

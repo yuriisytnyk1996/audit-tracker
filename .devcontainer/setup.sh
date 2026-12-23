@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs once inside a new devcontainer: installs mise, then every tool from mise.toml.
+# Runs once inside a new devcontainer: installs mise, every tool from mise.toml, then Claude Code.
 set -euo pipefail
 
 version="v2026.8.4"
@@ -24,3 +24,9 @@ cd "$(dirname "$0")/.."
 # Terminals pick up the tools and JAVA_HOME from here
 activate='eval "$("$HOME/.local/bin/mise" activate bash)"'
 grep -qxF "$activate" "$HOME/.bashrc" || echo "$activate" >> "$HOME/.bashrc"
+
+# The volume is created as root, but Claude runs as vscode
+sudo chown vscode:vscode "$HOME/.claude"
+
+# The installer verifies the binary's checksum; Claude then updates itself
+curl -fsSL https://claude.ai/install.sh | bash
