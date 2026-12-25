@@ -1,6 +1,10 @@
 services:
   dev:
-    image: mcr.microsoft.com/devcontainers/base:trixie
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
     command: sleep infinity
     user: vscode
     environment:
