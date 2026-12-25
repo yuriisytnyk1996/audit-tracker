@@ -9,6 +9,12 @@ services:
       - "127.0.0.1:${POSTGRES_PORT}:5432"
     secrets:
       - POSTGRES_PASSWORD
+    healthcheck:
+      # Over TCP: the temporary server used during first-time setup listens only on a socket
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "audit_app", "-d", "audit_workspace"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
 secrets:
   POSTGRES_PASSWORD:
     environment: POSTGRES_PASSWORD

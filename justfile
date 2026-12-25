@@ -17,7 +17,7 @@ build:
   {{in_api}} ./mvnw clean package
 
 db:
-  varlock run -- docker compose up -d
+  varlock run -- docker compose up -d --wait
 
 secrets:
   gitleaks git --pre-commit --staged --redact
