@@ -21,18 +21,10 @@ db:
 
 secrets:
   gitleaks git --pre-commit --staged --redact
+  {{with_secret}} varlock run -- varlock scan --staged
 
 secrets-all:
   gitleaks git --redact
 
-# `varlock run` fails if the password cannot be read; `varlock scan` alone would pass
-env-leaks:
-  {{with_secret}} varlock run -- varlock scan --staged
-
-[macos]
-seal:
-  varlock keychain import .env
-
-[linux]
 seal:
   varlock encrypt --file .env

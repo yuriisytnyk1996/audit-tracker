@@ -8,7 +8,8 @@
 target/
 .idea/
 *.iml
-.vscode/
+.vscode/*
+!.vscode/extensions.json
 
 # Frontend
 node_modules/
