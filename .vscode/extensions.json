@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "vscjava.vscode-java-pack",
+    "vmware.vscode-boot-dev-pack",
+    "redhat.vscode-xml",
+    "redhat.vscode-yaml",
+    "varlock.env-spec-language",
+    "tamasfe.even-better-toml",
+    "nefrob.vscode-just-syntax",
+    "ms-vscode-remote.remote-containers",
+    "anthropic.claude-code"
+  ]
+}
