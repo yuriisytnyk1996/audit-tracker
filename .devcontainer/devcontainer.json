@@ -5,7 +5,6 @@
   "workspaceFolder": "/workspace",
   "remoteUser": "vscode",
   "initializeCommand": "mise exec -- just dev",
-  "postCreateCommand": "bash .devcontainer/setup.sh",
   "customizations": {
     "vscode": {
       "extensions": [
